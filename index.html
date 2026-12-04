@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Clean Team · Services de nettoyage professionnels</title>
-<meta name="description" content="Clean Team : nettoyage à domicile, fin de bail, fin de chantier, bureaux et bâtiments. Appelez le 26 32 97 16.">
+<meta name="description" content="Clean Team : nettoyage à domicile, fin de bail, fin de chantier, bureaux et bâtiments. Appelez le 34 21 00 01 ou le 49 26 10 24.">
 <meta name="theme-color" content="#023F7E">
 <meta property="og:title" content="Clean Team">
 <meta property="og:description" content="Votre propreté, notre priorité. Services de nettoyage professionnels.">
@@ -103,7 +103,7 @@ section{padding-block:clamp(36px,7vw,72px)}
 .contact h2{color:#fff}
 .contact .eyebrow{color:#bff3f2}
 .phone{font-family:var(--display);font-weight:800;font-size:clamp(2.2rem,9vw,3.6rem);letter-spacing:.04em;color:#fff;text-decoration:none;line-height:1.1;font-variant-numeric:tabular-nums}
-.contact .btn-primary{background:#fff;color:var(--navy)}
+.phones{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 34px}
 .contact p{color:#d9ecf7;max-width:40ch}
 
 footer{text-align:center;padding-block:28px calc(28px + env(safe-area-inset-bottom,0px));color:var(--navy)}
@@ -125,7 +125,8 @@ footer p{font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;color:var
   padding:10px max(16px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));
   background:linear-gradient(to top,rgba(233,248,248,.95),rgba(233,248,248,0));pointer-events:none;
   transition:opacity .3s,transform .3s}
-.callbar .btn{pointer-events:auto;width:100%;max-width:420px;justify-content:center}
+.callbar{gap:10px}
+.callbar .btn{pointer-events:auto;flex:1;max-width:240px;justify-content:center;padding:13px 10px;font-size:1rem;gap:8px}
 .callbar.hide{opacity:0;transform:translateY(100%)}
 @media (max-width:700px){.callbar{display:flex}footer{padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}}
 </style>
@@ -140,7 +141,10 @@ footer p{font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;color:var
       <h1>Votre propreté, <span>notre priorité</span></h1>
       <p class="lead">Des professionnels expérimentés pour le nettoyage des maisons, des appartements, des bureaux et des chantiers.</p>
       <div class="cta-row">
-        <a class="btn btn-primary" href="tel:+22226329716"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>26 32 97 16</a>
+        <a class="btn btn-primary" href="tel:+22234210001"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>34 21 00 01</a>
+        <a class="btn btn-primary" href="tel:+22249261024"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>49 26 10 24</a>
+      </div>
+      <div class="cta-row">
         <a class="btn btn-ghost" href="#services">Nos services</a>
       </div>
     </div>
@@ -201,9 +205,8 @@ footer p{font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;color:var
     <div class="contact glass reveal">
       <span class="eyebrow">Contact</span>
       <h2>Demandez votre devis</h2>
-      <a class="phone" href="tel:+22226329716">26 32 97 16</a>
+      <div class="phones"><a class="phone" href="tel:+22234210001">34 21 00 01</a><a class="phone" href="tel:+22249261024">49 26 10 24</a></div>
       <p>Appelez-nous pour un devis gratuit et adapté à vos besoins.</p>
-      <a class="btn btn-primary" href="tel:+22226329716"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Appeler maintenant</a>
     </div>
   </section>
 
@@ -214,7 +217,8 @@ footer p{font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;color:var
 </main>
 
 <div class="callbar" id="callbar">
-  <a class="btn btn-primary" href="tel:+22226329716"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Appeler · 26 32 97 16</a>
+  <a class="btn btn-primary" href="tel:+22234210001"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>34 21 00 01</a>
+  <a class="btn btn-primary" href="tel:+22249261024"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>49 26 10 24</a>
 </div>
 
 <script>
